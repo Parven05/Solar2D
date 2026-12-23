@@ -2,7 +2,7 @@
 
 [Back to README](../README.md)
 
-Solar2D uses SDL3 to manage the window and renderer. The simulation maintains celestial object positions and velocities in world space, while a separate camera converts them to the screen.
+Solar2D uses SDL3 to manage the window and renderer. The simulation keeps track of the positions and velocities of celestial objects in world space. A separate camera then converts world positions to screen coordinates.
 
 ## Source files
 

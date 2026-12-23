@@ -19,7 +19,7 @@ cmake -S . -B build
 bash run.sh
 ```
 
-The first configure downloads dependencies into `libraries/`. The script builds the project, enters `bin/` and launches the executable.
+The first configuration downloads the dependencies into `libraries/`. Then, the script builds the project, enters `bin/`, and launches the executable.
 
 The font and planet texture paths begin with `../resources/`, so the application expects `bin/` as its working directory. If launching manually, use `cd bin` before starting the built executable.
 
@@ -32,6 +32,6 @@ The font and planet texture paths begin with `../resources/`, so the application
 | Hold and drag the middle mouse button | Pan the view. |
 | Close the window | Exit the application. |
 
-The default camera begins centered on the Sun. Zoom out to view the more distant planets.
+The default camera view is centered on the Sun. Zoom out to see the more distant planets.
 
 If a texture or font fails to load, check the working directory and confirm the `resources/` folder is present. Continue with the [architecture guide](architecture.md).

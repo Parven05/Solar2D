@@ -19,7 +19,7 @@ Middle-button dragging shifts the camera by mouse movement divided by zoom. Scro
 
 ## Drawing planets
 
-[CelestialObject::draw()](../src/celestialObjects.cpp) converts the planet's center to screen coordinates and scales its width and height by camera zoom. It constructs a destination rectangle centered on that point, then draws the texture using SDL_RenderTexture.
+[CelestialObject::draw()](../src/celestialObjects.cpp) converts the planet's center to screen coordinates and scales its width and height by camera zoom. It then constructs a destination rectangle centered on that point and uses SDL_RenderTexture to draw the texture.
 
 The sprite paths come from [assets.hpp](../include/assets.hpp). Texture files and the font are in [resources/](../resources/). Text labels are rendered in screen space using SDL_ttf with the same transformed planet centers.
 

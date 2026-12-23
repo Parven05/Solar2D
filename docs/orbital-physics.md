@@ -28,9 +28,9 @@ newAcceleration = gravity evaluated at newPosition
 newVelocity = velocity + 0.5 * (acceleration + newAcceleration) * dt
 ```
 
-The time step comes from the change in SDL ticks divided by 10.0, which speeds up the simulated time relative to ordinary milliseconds-to-seconds conversion.
+The time step is calculated by dividing the change in SDL ticks by 10.0. This makes the simulated time go faster than the normal conversion of milliseconds to seconds.
 
-When the initial separation is at most one unit, the code falls back to a velocity-only position step to reduce singularity risk. The new separation after integration currently has no separate zero-distance guard.
+When the initial separation is at most one unit, the code uses a velocity-only position step to reduce the risk of a singularity. The new separation after integration currently has no separate zero-distance guard.
 
 ## Experimenting
 
