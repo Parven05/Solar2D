@@ -37,6 +37,13 @@ Follow the [setup guide](docs/getting-started.md) for detailed instructions.
 | [Orbital physics](docs/orbital-physics.md) | Gravity, integration and simulation parameters |
 | [Camera and rendering](docs/camera-and-rendering.md) | Coordinate conversion, textures and labels |
 
+## Limitations
+
+- **Physics accuracy.** Only the Sun's gravity is applied to each planet. Solar mass, planet sizes and time scaling are illustrative. See [Orbital physics](docs/orbital-physics.md).
+- **Numerical stability.** The variable time step and missing post-integration zero-distance guard can lead to unstable motion.
+- **Resource ownership.** Celestial objects own raw texture pointers and are copied into a vector, which can lead to duplicate destruction. Some position and size fields are used before assignment during construction.
+- **Rendering and input.** Orbit drawing is disabled and the event loop handles at most one event per iteration. See [Camera and rendering](docs/camera-and-rendering.md).
+
 ## AI declaration
 
 The project was developed without AI assistance. AI was used only for documentation. See the [AI declaration](AI-DECLARATION.md) for details.
