@@ -1,6 +1,7 @@
 # Solar2D
 
 [![AI-DECLARATION: assist](https://img.shields.io/badge/䷼%20AI--DECLARATION-assist-fef9c3?labelColor=fef9c3)](https://ai-declaration.md)
+[![Maintenance: inactive](https://img.shields.io/badge/maintenance-inactive-orange)](#project-status)
 
 A 2D solar system simulation written in C++17 using SDL3. It explores gravitational motion, velocity Verlet integration and camera-based rendering.
 
@@ -37,6 +38,10 @@ Follow the [setup guide](docs/getting-started.md) for detailed instructions.
 | [Orbital physics](docs/orbital-physics.md) | Gravity, integration and simulation parameters |
 | [Camera and rendering](docs/camera-and-rendering.md) | Coordinate conversion, textures and labels |
 | [Limitations](docs/limitations.md) | Known issues with coding practices, physics and rendering |
+
+## Project status
+
+Active development and maintenance have ended. The source code and documentation remain available for learning and reference. Feel free to fork and improve the project under its license.
 
 ## AI declaration
 
