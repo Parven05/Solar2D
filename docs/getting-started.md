@@ -34,4 +34,4 @@ The font and planet texture paths begin with `../resources/`, so the application
 
 The default camera view is centered on the Sun. Zoom out to see the more distant planets.
 
-If a texture or font fails to load, check the working directory and confirm the `resources/` folder is present. Continue with the [architecture guide](architecture.md).
+If a texture or font fails to load, check the working directory and confirm the `resources/` folder is present.

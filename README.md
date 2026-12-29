@@ -1,6 +1,6 @@
 # Solar2D
 
-A C++17 simulation of the Sun and eight planets using SDL3 and velocity Verlet integration. Pan and zoom to follow their orbits.
+I built Solar2D to learn how to simulate planetary orbits in C++ and draw them with SDL3. Pan and zoom to follow the eight planets.
 
 ![Solar2D preview](https://github.com/user-attachments/assets/e38c2fc5-0c1e-4c7f-b986-a634aa71c3c1)
 
