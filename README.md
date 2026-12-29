@@ -13,4 +13,4 @@ bash run.sh
 
 I wrote the original code by hand without AI. [AI use](AI-DECLARATION.md) was limited to documentation.
 
-Archived · [GPL-3.0](LICENSE)
+<sub>Archived · [GPL-3.0](LICENSE)</sub>
